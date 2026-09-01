@@ -1,0 +1,73 @@
+steamItemId	generator	asset	name	rarity
+200	10200	#321	1999 Mayyda TX7 Wave Edition Stage 1	Epic
+201	10201	#322	1999 Mayyda TX7 Wave Edition Stage 2	Legendary
+202	10202	#323	1999 Mayyda TX7 Wave Edition Stage 3	Mythical
+203	10203	#324	1989 Mayyda TX7 II Wave Edition Stage 1	Rare
+204	10204	#325	1989 Mayyda TX7 II Wave Edition Stage 2	Epic
+205	10205	#326	1989 Mayyda TX7 II Wave Edition Stage 3	Legendary
+206	10206	#327	1990 Nakama Sylvie R-13 Wave Edition Stage 1	Rare
+207	10207	#328	1990 Nakama Sylvie R-13 Wave Edition Stage 2	Epic
+208	10208	#329	1990 Nakama Sylvie R-13 Wave Edition Stage 3	Legendary
+209	10209	#330	1986 Tofuta Korulla Tourer 86 Wave Edition Stage 1	Epic
+210	10210	#331	1986 Tofuta Korulla Tourer 86 Wave Edition Stage 2	Legendary
+211	10211	#332	1986 Tofuta Korulla Tourer 86 Wave Edition Stage 3	Mythical
+212	10212	#333	1995 Bayeric EC36 V3 Wave Edition Stage 1	Rare
+213	10213	#334	1995 Bayeric EC36 V3 Wave Edition Stage 2	Epic
+214	10214	#335	1995 Bayeric EC36 V3 Wave Edition Stage 3	Legendary
+215	10215	#336	1998 Kizaru Kaiju Wave Edition Stage 1	Uncommon
+216	10216	#337	1998 Kizaru Kaiju Wave Edition Stage 2	Rare
+217	10217	#338	1998 Kizaru Kaiju Wave Edition Stage 3	Epic
+218	10218	#339	2004 Mayyda TX9 Wave Edition Stage 1	Uncommon
+219	10219	#340	2004 Mayyda TX9 Wave Edition Stage 2	Rare
+220	10220	#341	2004 Mayyda TX9 Wave Edition Stage 3	Epic
+221	10221	#342	2007 Nakama XX-350 Wave Edition Stage 1	Rare
+222	10222	#343	2007 Nakama XX-350 Wave Edition Stage 2	Epic
+223	10223	#344	2007 Nakama XX-350 Wave Edition Stage 3	Legendary
+224	10224	#345	2003 Nakama Argento 35 Wave Edition Stage 1	Uncommon
+225	10225	#346	2003 Nakama Argento 35 Wave Edition Stage 2	Rare
+226	10226	#347	2003 Nakama Argento 35 Wave Edition Stage 3	Epic
+227	10227	#348	1997 Nakama Sylvie R-14 Wave Edition Stage 1	Rare
+228	10228	#349	1997 Nakama Sylvie R-14 Wave Edition Stage 2	Epic
+229	10229	#350	1997 Nakama Sylvie R-14 Wave Edition Stage 3	Legendary
+230	10230	#351	1991 Nakama RTR-32 Wave Edition Stage 1	Epic
+231	10231	#352	1991 Nakama RTR-32 Wave Edition Stage 2	Legendary
+232	10232	#353	1991 Nakama RTR-32 Wave Edition Stage 3	Mythical
+233	10233	#354	2002 Nakama RTR-34 Wave Edition Stage 1	Epic
+234	10234	#355	2002 Nakama RTR-34 Wave Edition Stage 2	Legendary
+235	10235	#356	2002 Nakama RTR-34 Wave Edition Stage 3	Mythical
+236	10236	#357	1990 Mayyda Mitat TX4 Wave Edition Stage 1	Uncommon
+237	10237	#358	1990 Mayyda Mitat TX4 Wave Edition Stage 2	Rare
+238	10238	#359	1990 Mayyda Mitat TX4 Wave Edition Stage 3	Epic
+239	10239	#360	2005 Tofuta HaiBox Wave Edition Stage 1	Common
+240	10240	#361	2005 Tofuta HaiBox Wave Edition Stage 2	Uncommon
+241	10241	#362	2005 Tofuta HaiBox Wave Edition Stage 3	Rare
+242	10242	#363	1978 Nakama Sunlite Truck Wave Edition Stage 1	Common
+243	10243	#364	1978 Nakama Sunlite Truck Wave Edition Stage 2	Uncommon
+244	10244	#365	1978 Nakama Sunlite Truck Wave Edition Stage 3	Rare
+245	10245	#366	1985 Velvo 252 Wagon Wave Edition Stage 1	Common
+246	10246	#367	1985 Velvo 252 Wagon Wave Edition Stage 2	Uncommon
+247	10247	#368	1985 Velvo 252 Wagon Wave Edition Stage 3	Rare
+248	10248	#369	2010 Hyongdei Nemesys Coupe Wave Edition Stage 1	Uncommon
+249	10249	#370	2010 Hyongdei Nemesys Coupe Wave Edition Stage 2	Rare
+250	10250	#371	2010 Hyongdei Nemesys Coupe Wave Edition Stage 3	Epic
+251	10251	#372	1991 Tofuta Soara Z30 Wave Edition Stage 1	Rare
+252	10252	#373	1991 Tofuta Soara Z30 Wave Edition Stage 2	Epic
+253	10253	#374	1991 Tofuta Soara Z30 Wave Edition Stage 3	Legendary
+254	10254	#375	2012 Tofuta TT 87 Wave Edition Stage 1	Rare
+255	10255	#376	2012 Tofuta TT 87 Wave Edition Stage 2	Epic
+256	10256	#377	2012 Tofuta TT 87 Wave Edition Stage 3	Legendary
+257	10257	#378	1972 Nakama XX-240 Wave Edition Stage 1	Rare
+258	10258	#379	1972 Nakama XX-240 Wave Edition Stage 2	Epic
+259	10259	#380	1972 Nakama XX-240 Wave Edition Stage 3	Legendary
+260	10260	#381	1995 Porcha 948 Turbo Wave Edition Stage 1	Epic
+261	10261	#382	1995 Porcha 948 Turbo Wave Edition Stage 2	Legendary
+262	10262	#383	1995 Porcha 948 Turbo Wave Edition Stage 3	Mythical
+263	10263	#384	1990 Lamburcini Demgon Wave Edition Stage 1	Legendary
+264	10264	#385	1990 Lamburcini Demgon Wave Edition Stage 2	Mythical
+265	10265	#386	1990 Lamburcini Demgon Wave Edition Stage 3	Mythical
+266	10266	#387	1987 Ferrosi Fe40 Wave Edition Stage 1	Legendary
+267	10267	#388	1987 Ferrosi Fe40 Wave Edition Stage 2	Mythical
+268	10268	#389	1987 Ferrosi Fe40 Wave Edition Stage 3	Mythical
+269	10269	#390	1994 Macklaryn F2 Wave Edition Stage 1	Mythical
+270	10270	#391	1994 Macklaryn F2 Wave Edition Stage 2	Mythical
+271	10271	#392	1994 Macklaryn F2 Wave Edition Stage 3	Mythical
